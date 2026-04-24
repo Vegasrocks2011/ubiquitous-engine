@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GCSE Physics Paper 1 — Forces, Motion, Thermal & Electricity KO</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:#f5f5f3;color:#1a1a1a;font-size:15px;line-height:1.6}
+.app{max-width:900px;margin:0 auto;padding:1.5rem 1rem 3rem}
+h1{font-size:22px;font-weight:600;margin-bottom:4px}
+h2{font-size:17px;font-weight:600;margin-bottom:10px}
+h3{font-size:14px;font-weight:600;margin-bottom:6px}
+.subtitle{font-size:13px;color:#666;margin-bottom:20px}
+
+.nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:22px}
+.nb{padding:7px 14px;font-size:13px;border:1px solid #ccc;border-radius:8px;background:#fff;color:#555;cursor:pointer;font-family:inherit}
+.nb:hover{background:#f0f0f0}
+.nb.on{background:#1a56db;color:#fff;border-color:#1a56db}
+
+.pg{display:none}.pg.on{display:block}
+
+.card{background:#fff;border:1px solid #e0e0e0;border-radius:12px;padding:1rem 1.2rem;margin-bottom:12px}
+.c-blue{border-left:4px solid #3b82f6}
+.c-teal{border-left:4px solid #14b8a6}
+.c-purple{border-left:4px solid #8b5cf6}
+.c-amber{border-left:4px solid #f59e0b}
+.c-red{border-left:4px solid #ef4444}
+.c-green{border-left:4px solid #22c55e}
+.c-coral{border-left:4px solid #f97316}
+.c-pink{border-left:4px solid #ec4899}
+.c-indigo{border-left:4px solid #6366f1}
+.c-sky{border-left:4px solid #0ea5e9}
+
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+
+.bdg{display:inline-block;padding:2px 10px;border-radius:6px;font-size:12px;font-weight:600;margin-bottom:7px}
+.b-blue{background:#dbeafe;color:#1e40af}
+.b-teal{background:#ccfbf1;color:#0f766e}
+.b-purple{background:#ede9fe;color:#6d28d9}
+.b-amber{background:#fef3c7;color:#92400e}
+.b-red{background:#fee2e2;color:#991b1b}
+.b-green{background:#dcfce7;color:#166534}
+.b-coral{background:#ffedd5;color:#9a3412}
+.b-pink{background:#fce7f3;color:#9d174d}
+.b-indigo{background:#e0e7ff;color:#3730a3}
+.b-sky{background:#e0f2fe;color:#075985}
+
+.fbox{background:#f3f4f6;border-radius:8px;padding:10px 14px;font-size:16px;font-weight:700;text-align:center;margin:8px 0}
+.fbox-sm{background:#f3f4f6;border-radius:8px;padding:6px 12px;font-size:13px;font-weight:700;text-align:center;margin:5px 0}
+
+.row{display:flex;align-items:flex-start;gap:10px;padding:6px 0;border-bottom:1px solid #f0f0f0}
+.row:last-child{border-bottom:none}
+.tm{font-weight:600;font-size:13px;min-width:145px;flex-shrink:0}
+.df{font-size:13px;color:#444;line-height:1.5}
+
+.st{font-size:12px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:.07em;margin-bottom:9px;margin-top:18px}
+
+.warn{background:#fee2e2;border-left:4px solid #ef4444;border-radius:0 8px 8px 0;padding:8px 12px;font-size:13px;color:#991b1b;margin-top:9px;line-height:1.5}
+.info{background:#dbeafe;border-left:4px solid #3b82f6;border-radius:0 8px 8px 0;padding:8px 12px;font-size:13px;color:#1e40af;margin-top:9px;line-height:1.5}
+.success{background:#dcfce7;border-left:4px solid #22c55e;border-radius:0 8px 8px 0;padding:8px 12px;font-size:13px;color:#166534;margin-top:9px;line-height:1.5}
+.amber-box{background:#fef3c7;border-left:4px solid #f59e0b;border-radius:0 8px 8px 0;padding:8px 12px;font-size:13px;color:#92400e;margin-top:9px;line-height:1.5}
+
+.divider{border:none;border-top:3px solid #e0e0e0;margin:26px 0}
+
+.topic-banner{border-radius:10px;padding:8px 16px;font-size:14px;font-weight:700;color:#fff;margin:22px 0 14px;display:flex;align-items:center;gap:8px}
+.tb-blue{background:#1e40af}
+.tb-teal{background:#0f766e}
+.tb-purple{background:#6d28d9}
+.tb-amber{background:#92400e}
+.tb-coral{background:#9a3412}
+.tb-pink{background:#9d174d}
+.tb-indigo{background:#3730a3}
+.tb-sky{background:#075985}
+
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;padding:8px 10px;font-weight:600;border-bottom:2px solid #e0e0e0;background:#f9f9f9}
+td{padding:7px 10px;border-bottom:1px solid #f0f0f0;vertical-align:top}
+tr:last-child td{border-bottom:none}
+
+/* SELF ASSESSMENT */
+.rag-section{margin-bottom:20px}
+.rag-header{font-size:15px;font-weight:700;padding:8px 14px;border-radius:8px 8px 0 0;margin-bottom:0;color:#fff}
+.rh-blue{background:#1e40af}.rh-teal{background:#0f766e}.rh-purple{background:#6d28d9}
+.rh-amber{background:#92400e}.rh-coral{background:#9a3412}.rh-pink{background:#9d174d}
+.rh-indigo{background:#3730a3}.rh-sky{background:#075985}
+.rag-body{background:#fff;border:1px solid #e0e0e0;border-top:none;border-radius:0 0 10px 10px;overflow:hidden}
+.rag-row{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid #f0f0f0;flex-wrap:wrap;gap:8px}
+.rag-row:last-child{border-bottom:none}
+.rag-skill{font-size:13px;flex:1;min-width:200px}
+.rag-btns{display:flex;gap:6px}
+.rb2{padding:5px 14px;font-size:12px;border:1px solid #ccc;border-radius:6px;background:#f9f9f9;cursor:pointer;font-family:inherit;font-weight:600}
+.rb2:hover{opacity:.85}
+.rg{background:#16a34a;color:#fff;border-color:#16a34a}
+.ra{background:#d97706;color:#fff;border-color:#d97706}
+.rr{background:#dc2626;color:#fff;border-color:#dc2626}
+
+/* DIAGNOSTIC */
+.qb{background:#fff;border:1px solid #e0e0e0;border-radius:12px;padding:1rem 1.2rem;margin-bottom:14px}
+.qt{font-size:14px;margin-bottom:12px;line-height:1.55}
+.ob{display:block;width:100%;text-align:left;padding:8px 14px;margin-bottom:6px;font-size:13px;border:1px solid #ddd;border-radius:8px;background:#f9f9f9;color:#1a1a1a;cursor:pointer;font-family:inherit}
+.ob:hover:not(:disabled){background:#f0f0f0}
+.ob:disabled{cursor:default}
+.oc{background:#dcfce7;color:#166534;border-color:#22c55e;font-weight:600}
+.ow{background:#fee2e2;color:#991b1b;border-color:#ef4444}
+.orc{background:#dcfce7;color:#166534;border-color:#22c55e}
+.fb{font-size:13px;margin-top:8px;padding:8px 12px;border-radius:8px;line-height:1.5;display:none}
+.fb.on{display:block}
+.fbc{background:#dcfce7;color:#166534}
+.fbw{background:#fee2e2;color:#991b1b}
+
+/* CALC */
+.ci{width:100%;padding:8px 12px;font-size:14px;border:1px solid #ccc;border-radius:8px;background:#f9f9f9;margin:8px 0;font-family:inherit}
+.ci:focus{outline:2px solid #3b82f6;border-color:#3b82f6}
+.ckb{padding:8px 20px;font-size:13px;border:1px solid #ccc;border-radius:8px;background:#f9f9f9;color:#1a1a1a;cursor:pointer;font-family:inherit;font-weight:500}
+.ckb:hover{background:#f0f0f0}
+
+.ab{padding:10px 26px;font-size:14px;border:none;border-radius:8px;background:#1a56db;color:#fff;cursor:pointer;font-family:inherit;font-weight:600}
+.ab:hover{background:#1e40af}
+
+/* SUMMARY */
+.tr2{display:flex;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid #f0f0f0;flex-wrap:wrap;gap:6px}
+.tr2:last-child{border-bottom:none}
+.pill{padding:3px 11px;border-radius:20px;font-size:12px;font-weight:600}
+.pig{background:#dcfce7;color:#166534}
+.pia{background:#fef3c7;color:#92400e}
+.pir{background:#fee2e2;color:#991b1b}
+.stat-card{background:#fff;border:1px solid #e0e0e0;border-radius:12px;padding:1rem;text-align:center}
+.stat-label{font-size:12px;color:#888;margin-bottom:6px}
+.stat-val{font-size:24px;font-weight:700}
+
+.section-score{background:#fff;border:1px solid #e0e0e0;border-radius:10px;padding:10px 14px;margin-bottom:8px}
+.ss-label{font-size:13px;font-weight:600;margin-bottom:6px}
+.ss-bar-wrap{background:#f0f0f0;border-radius:4px;height:8px;width:100%;margin-bottom:4px}
+.ss-bar{height:8px;border-radius:4px;transition:width 0.5s}
+
+@media(max-width:600px){.g2,.g3{grid-template-columns:1fr}.rag-row{flex-direction:column;align-items:flex-start}}
+@media print{.nav,.ab{display:none}}
+</style>
+</head>
+<body>
+<div class="app">
+
+<div class="nav">
+  <button class="nb on" onclick="sp('ko')">Knowledge Organiser</button>
+  <button class="nb" onclick="sp('sa')">RAG Self-Assessment</button>
+  <button class="nb" onclick="sp('dq')">Diagnostic Questions</button>
+  <button class="nb" onclick="sp('cq')">Calculation Practice</button>
+  <button class="nb" onclick="bs();sp('sm')">My Summary</button>
+</div>
+
+<!-- ══════════════════════════ KNOWLEDGE ORGANISER ══════════════ -->
+<div class="pg on" id="pg-ko">
+<h1>GCSE Physics — Paper 1 Knowledge Organiser</h1>
+<p class="subtitle">Forces &amp; Motion · Energy · Power · Pressure · Thermal Physics · States of Matter · Heating &amp; Cooling</p>
+
+<!-- ── FORCES & MOTION ── -->
+<div class="topic-banner tb-blue">1 · Forces &amp; Motion</div>
+
+<div class="st">Forces acting on objects</div>
+<div class="card c-blue">
+  <div class="g2">
+    <div>
+      <div class="row"><span class="tm">Gravity / Weight</span><span class="df">Pulls all objects towards Earth's centre. W = mg. Non-contact force.</span></div>
+      <div class="row"><span class="tm">Normal contact</span><span class="df">Perpendicular force from a surface on an object resting on it. Equal and opposite to weight when stationary.</span></div>
+      <div class="row"><span class="tm">Friction</span><span class="df">Opposes relative motion between surfaces. Contact force. Always acts opposite to direction of motion.</span></div>
+      <div class="row"><span class="tm">Tension</span><span class="df">Force transmitted through a string, rope or spring. Acts along the object.</span></div>
+    </div>
+    <div>
+      <div class="row"><span class="tm">Resultant force</span><span class="df">Single force with same effect as all forces combined. If resultant = 0 → equilibrium.</span></div>
+      <div class="row"><span class="tm">Newton's 2nd Law</span><span class="df">F = ma. Resultant force (N) = mass (kg) × acceleration (m/s²).</span></div>
+      <div class="row"><span class="tm">Weight formula</span><span class="df">W = mg. g = 10 N/kg on Earth.</span></div>
+      <div class="row"><span class="tm">Speed formula</span><span class="df">speed = distance ÷ time (m/s = m ÷ s)</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="st">Circular motion and centripetal force</div>
+<div class="card c-purple">
+  <span class="bdg b-purple">Centripetal force</span>
+  <div class="g2" style="margin-top:6px">
+    <div>
+      <p style="font-size:13px;color:#444;line-height:1.6">An object moving in a circle is <strong>constantly changing direction</strong> — it is always accelerating towards the centre of the circle. This requires a <strong>centripetal force</strong> directed towards the centre.</p>
+      <p style="font-size:13px;color:#444;line-height:1.6;margin-top:8px">The centripetal force is not a new type of force — it is provided by an existing force such as gravity (planets orbiting the Sun), tension (ball on a string) or friction (car cornering).</p>
+    </div>
+    <div>
+      <div class="row"><span class="tm">Direction</span><span class="df">Always towards the centre of the circle</span></div>
+      <div class="row"><span class="tm">Planets / satellites</span><span class="df">Gravity provides centripetal force. Circular orbits at constant speed — direction constantly changes but speed constant.</span></div>
+      <div class="row"><span class="tm">Faster speed</span><span class="df">Requires larger centripetal force for same radius</span></div>
+      <div class="row"><span class="tm">Larger radius</span><span class="df">Requires smaller centripetal force for same speed</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="st">Speed calculations</div>
+<div class="card c-teal">
+  <div class="g3">
+    <div style="text-align:center"><div class="fbox">v = d ÷ t</div><p style="font-size:12px;color:#666;margin-top:4px">v in m/s, d in m, t in s</p></div>
+    <div style="text-align:center"><div class="fbox">d = v × t</div><p style="font-size:12px;color:#666;margin-top:4px">Distance in metres</p></div>
+    <div style="text-align:center"><div class="fbox">t = d ÷ v</div><p style="font-size:12px;color:#666;margin-top:4px">Time in seconds</p></div>
+  </div>
+  <div class="warn">Speed is a scalar (size only). Velocity is a vector (size + direction). Average speed = total distance ÷ total time.</div>
+</div>
+
+<div class="st">Energy changes during motion</div>
+<div class="card c-coral">
+  <div class="g2">
+    <div>
+      <div class="row"><span class="tm">Kinetic energy</span><span class="df">Energy of a moving object. Ek = ½mv². Increases with speed and mass.</span></div>
+      <div class="row"><span class="tm">Gravitational PE</span><span class="df">Energy stored due to height. Ep = mgh. Increases as height increases.</span></div>
+      <div class="row"><span class="tm">Conservation</span><span class="df">Energy is never created or destroyed — only transferred between stores.</span></div>
+    </div>
+    <div>
+      <div class="row"><span class="tm">Falling object</span><span class="df">Ep → Ek (gravitational PE converts to kinetic energy as object falls)</span></div>
+      <div class="row"><span class="tm">Braking car</span><span class="df">Ek → thermal (friction converts kinetic energy to thermal energy in brakes)</span></div>
+      <div class="row"><span class="tm">Rocket launch</span><span class="df">Chemical → kinetic + gravitational PE. Thrust force overcomes weight.</span></div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+<!-- ── ENERGY STORES & TRANSFERS ── -->
+<div class="topic-banner tb-teal">2 · Energy Stores &amp; Transfers</div>
+
+<div class="card c-teal">
+  <div class="g2">
+    <div>
+      <h3 style="margin-bottom:8px">Energy stores</h3>
+      <div class="row"><span class="tm">Kinetic</span><span class="df">Moving objects. Ek = ½mv²</span></div>
+      <div class="row"><span class="tm">Gravitational PE</span><span class="df">Objects at height. Ep = mgh</span></div>
+      <div class="row"><span class="tm">Thermal</span><span class="df">Internal energy — vibration of particles</span></div>
+      <div class="row"><span class="tm">Chemical</span><span class="df">Fuels, food, batteries</span></div>
+      <div class="row"><span class="tm">Elastic (strain)</span><span class="df">Stretched/compressed springs. E = ½ke²</span></div>
+      <div class="row"><span class="tm">Nuclear</span><span class="df">Stored in atomic nuclei</span></div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:8px">Rockets and satellites</h3>
+      <p style="font-size:13px;color:#444;line-height:1.6;margin-bottom:8px"><strong>Rocket launching:</strong> Chemical energy → kinetic energy + gravitational PE. Thrust (from burning fuel) must exceed weight to lift off.</p>
+      <p style="font-size:13px;color:#444;line-height:1.6;margin-bottom:8px"><strong>Satellite in orbit:</strong> Moves at constant speed — gravity provides centripetal force. Kinetic energy constant; direction constantly changes.</p>
+      <div class="success">Conservation of energy: energy is always conserved — it transfers between stores but the total remains constant in a closed system.</div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+<!-- ── POWER ── -->
+<div class="topic-banner tb-purple">3 · Power</div>
+
+<div class="card c-purple">
+  <span class="bdg b-purple">Power = rate of energy transfer</span>
+  <div class="g2" style="margin-top:8px">
+    <div>
+      <div class="fbox">P = E ÷ t</div>
+      <div class="row"><span class="tm">P</span><span class="df">Power (W — watts)</span></div>
+      <div class="row"><span class="tm">E</span><span class="df">Energy transferred (J — joules)</span></div>
+      <div class="row"><span class="tm">t</span><span class="df">Time (s — seconds)</span></div>
+      <div class="fbox-sm" style="margin-top:8px">1 kW = 1000 W</div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:8px">Data handling skills</h3>
+      <div class="row"><span class="tm">Mean value</span><span class="df">Add all values, divide by the number of values</span></div>
+      <div class="row"><span class="tm">Anomalous results</span><span class="df">Values that do not fit the pattern — exclude from mean calculations. Likely caused by measurement error.</span></div>
+      <div class="row"><span class="tm">Tables</span><span class="df">Headings must include quantity and unit (e.g. Time / s). Values should be consistent decimal places.</span></div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+<!-- ── PRESSURE ── -->
+<div class="topic-banner tb-amber">4 · Pressure</div>
+
+<div class="card c-amber">
+  <div class="g2">
+    <div>
+      <div class="fbox">P = F ÷ A</div>
+      <div class="row" style="margin-top:4px"><span class="tm">P</span><span class="df">Pressure (Pa — pascals or N/m²)</span></div>
+      <div class="row"><span class="tm">F</span><span class="df">Force (N — newtons)</span></div>
+      <div class="row"><span class="tm">A</span><span class="df">Area (m² — square metres)</span></div>
+      <div class="info">Smaller area → higher pressure for same force. Example: a nail has a tiny area — huge pressure at the tip.</div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:8px">Measuring pressure — method</h3>
+      <ol style="font-size:13px;color:#444;margin-left:16px;line-height:1.8">
+        <li>Measure the force applied (use a newton meter)</li>
+        <li>Measure the contact area (e.g. length × width in m²)</li>
+        <li>Calculate: P = F ÷ A</li>
+      </ol>
+      <h3 style="margin-bottom:6px;margin-top:12px">Real-life examples</h3>
+      <p style="font-size:13px;color:#444;line-height:1.6">Skis — large area reduces pressure on snow. Drawing pin — small area gives high pressure to penetrate. Tractor tyres — wide to reduce pressure on soft ground.</p>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+<!-- ── THERMAL PHYSICS & SHC ── -->
+<div class="topic-banner tb-coral">5 · Thermal Physics &amp; Specific Heat Capacity</div>
+
+<div class="card c-coral">
+  <span class="bdg b-coral">Q = mcΔT</span>
+  <div class="g2" style="margin-top:8px">
+    <div>
+      <div class="fbox">Q = m × c × ΔT</div>
+      <div class="row"><span class="tm">Q</span><span class="df">Energy (J — joules)</span></div>
+      <div class="row"><span class="tm">m</span><span class="df">Mass (kg)</span></div>
+      <div class="row"><span class="tm">c</span><span class="df">Specific heat capacity (J/kg°C)</span></div>
+      <div class="row"><span class="tm">ΔT</span><span class="df">Temperature change (°C) = T<sub>final</sub> − T<sub>initial</sub></span></div>
+      <div class="row"><span class="tm">Water</span><span class="df">c = 4200 J/kg°C — high SHC, used as coolant</span></div>
+      <div class="row"><span class="tm">Aluminium</span><span class="df">c = 900 J/kg°C</span></div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:8px">Experiment to determine SHC</h3>
+      <ol style="font-size:13px;color:#444;margin-left:16px;line-height:1.8">
+        <li>Measure mass of material (kg)</li>
+        <li>Insulate the block</li>
+        <li>Heat with electrical immersion heater</li>
+        <li>Measure energy input: Q = VIt</li>
+        <li>Record temperature change</li>
+        <li>Calculate: c = Q ÷ (mΔT)</li>
+      </ol>
+      <div class="warn">Experimental c is always higher than the true value — energy is lost to the surroundings.</div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+<!-- ── STATES OF MATTER ── -->
+<div class="topic-banner tb-pink">6 · States of Matter</div>
+
+<div class="card c-pink">
+  <div style="overflow-x:auto">
+  <table>
+    <thead>
+      <tr>
+        <th>Property</th>
+        <th style="color:#0f766e">Solid</th>
+        <th style="color:#1e40af">Liquid</th>
+        <th style="color:#6d28d9">Gas</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Arrangement</td><td>Regular, close-packed lattice</td><td>Irregular, close together</td><td>Random, widely spaced</td></tr>
+      <tr><td>Motion</td><td>Vibrate in fixed positions</td><td>Flow past each other</td><td>Rapid, random, free movement</td></tr>
+      <tr><td>Forces</td><td>Very strong</td><td>Moderate</td><td>Negligible</td></tr>
+      <tr><td>Shape</td><td>Fixed</td><td>Takes container shape</td><td>Fills container</td></tr>
+      <tr><td>Compressible?</td><td>No</td><td>No</td><td>Yes</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="g2" style="margin-top:12px">
+    <div>
+      <h3 style="margin-bottom:6px">Changes of state (melting)</h3>
+      <div class="row"><span class="tm">Melting</span><span class="df">Solid → Liquid. Particles gain enough energy to break free from lattice positions. Temperature stays constant during change of state.</span></div>
+      <div class="row"><span class="tm">Boiling</span><span class="df">Liquid → Gas. Particles gain enough energy to fully overcome intermolecular forces.</span></div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:6px">Heating curves</h3>
+      <p style="font-size:13px;color:#444;line-height:1.6">Flat sections on a heating curve = change of state. Temperature does not rise during melting or boiling because energy is used to break bonds between particles (not to increase KE).</p>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+<!-- ── HEATING & COOLING ── -->
+<div class="topic-banner tb-indigo">7 · Heating &amp; Cooling</div>
+
+<div class="card c-indigo">
+  <div class="g2">
+    <div>
+      <h3 style="margin-bottom:8px">Three methods of heat transfer</h3>
+      <div class="row"><span class="tm">Conduction</span><span class="df">Through solids. Particles vibrate and pass energy to neighbours. Metals conduct well — free electrons transfer energy quickly.</span></div>
+      <div class="row"><span class="tm">Convection</span><span class="df">Through fluids (liquids and gases). Hot fluid is less dense → rises. Cool fluid sinks. Creates convection currents.</span></div>
+      <div class="row"><span class="tm">Radiation</span><span class="df">Infrared waves — no medium needed. All objects emit and absorb thermal radiation. Does not require particles.</span></div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:8px">Colour and surface effects</h3>
+      <div class="row"><span class="tm">Matt black</span><span class="df">Best absorber and emitter of radiation</span></div>
+      <div class="row"><span class="tm">Shiny white</span><span class="df">Best reflector — poorest absorber and emitter</span></div>
+      <h3 style="margin-bottom:6px;margin-top:12px">Convection currents</h3>
+      <p style="font-size:13px;color:#444;line-height:1.6">Heated fluid expands → becomes less dense → rises. Cooler, denser fluid moves in to replace it → creates a circulation (convection current). Examples: sea breezes, radiators heating a room.</p>
+    </div>
+  </div>
+  <div class="success" style="margin-top:10px">Real-life applications: vacuum flask (reduces conduction, convection and radiation); solar panels (matt black surface to maximise absorption); loft insulation (traps air to reduce convection and conduction).</div>
+</div>
+
+<div style="text-align:center;margin-top:24px">
+  <button class="ab" onclick="sp('sa')">Go to RAG Self-Assessment →</button>
+</div>
+</div>
+
+<!-- ══════════════════════════ RAG SELF ASSESSMENT ══════════════ -->
+<div class="pg" id="pg-sa">
+<h1>RAG Self-Assessment Checklist</h1>
+<p class="subtitle">Rate every skill: <strong style="color:#16a34a">Green</strong> = confident · <strong style="color:#d97706">Amber</strong> = unsure · <strong style="color:#dc2626">Red</strong> = not yet learned</p>
+<div id="sa-wrap"></div>
+<div style="text-align:center;margin-top:20px">
+  <button class="ab" onclick="sp('dq')">Diagnostic Questions →</button>
+</div>
+</div>
+
+<!-- ══════════════════════════ DIAGNOSTIC ════════════════════════ -->
+<div class="pg" id="pg-dq">
+<h1>Diagnostic Questions</h1>
+<p class="subtitle">Select your answer for instant feedback. Questions cover all seven topic areas.</p>
+<div id="dq-wrap"></div>
+<div style="text-align:center;margin-top:20px">
+  <button class="ab" onclick="sp('cq')">Calculation Practice →</button>
+</div>
+</div>
+
+<!-- ══════════════════════════ CALCULATIONS ══════════════════════ -->
+<div class="pg" id="pg-cq">
+<h1>Calculation Practice</h1>
+<p class="subtitle">Show working on paper first, then type your numerical answer. Covers all key equations.</p>
+<div id="cq-wrap"></div>
+<div style="text-align:center;margin-top:20px">
+  <button class="ab" onclick="bs();sp('sm')">View My Summary →</button>
+</div>
+</div>
+
+<!-- ══════════════════════════ SUMMARY ═══════════════════════════ -->
+<div class="pg" id="pg-sm">
+<h1>My Summary</h1>
+<p class="subtitle">Your personalised performance breakdown across all topic areas</p>
+<div id="sm-wrap"></div>
+</div>
+
+</div>
+
+<script>
+/* ─── RAG DATA ─── */
+var RAG_SECTIONS=[
+  {id:'sec1',label:'Forces & Motion',cls:'rh-blue',skills:[
+    {id:'r1a',tx:'Understand forces acting on objects (gravity, normal contact, friction, tension)'},
+    {id:'r1b',tx:'Describe motion in circular orbits and explain what centripetal force is and what provides it'},
+    {id:'r1c',tx:'Calculate speed using v = d ÷ t and rearrangements'},
+    {id:'r1d',tx:'Explain changes in energy stores during motion (Ep ↔ Ek, friction → thermal)'}
+  ]},
+  {id:'sec2',label:'Energy Stores & Transfers',cls:'rh-teal',skills:[
+    {id:'r2a',tx:'Identify energy stores: kinetic, gravitational PE, thermal, chemical, elastic, nuclear'},
+    {id:'r2b',tx:'Explain energy transfer in rockets (chemical → KE + GPE) and satellites (constant KE, gravity = centripetal)'},
+    {id:'r2c',tx:'Understand and apply the conservation of energy principle'},
+    {id:'r2d',tx:'Apply energy changes to real contexts (braking, falling, launching)'}
+  ]},
+  {id:'sec3',label:'Power',cls:'rh-purple',skills:[
+    {id:'r3a',tx:'Define power as rate of energy transfer and apply P = E ÷ t'},
+    {id:'r3b',tx:'Calculate mean values from a set of data'},
+    {id:'r3c',tx:'Identify anomalous results and explain why they should be excluded from the mean'},
+    {id:'r3d',tx:'Present data in correctly formatted tables with headings including units'}
+  ]},
+  {id:'sec4',label:'Pressure',cls:'rh-amber',skills:[
+    {id:'r4a',tx:'Define pressure as force per unit area and state its unit (Pa)'},
+    {id:'r4b',tx:'Describe a method to measure pressure experimentally'},
+    {id:'r4c',tx:'Calculate pressure using P = F ÷ A and rearrangements'},
+    {id:'r4d',tx:'Apply pressure to real-life examples (skis, drawing pins, tyre width)'}
+  ]},
+  {id:'sec5',label:'Thermal Physics & SHC',cls:'rh-coral',skills:[
+    {id:'r5a',tx:'Understand specific heat capacity (c) — energy per kg per °C'},
+    {id:'r5b',tx:'Describe the experiment to determine SHC including how to measure energy input'},
+    {id:'r5c',tx:'Explain energy needed for temperature change using Q = mcΔT'},
+    {id:'r5d',tx:'Apply SHC in real applications (water as coolant, comparing materials)'}
+  ]},
+  {id:'sec6',label:'States of Matter',cls:'rh-pink',skills:[
+    {id:'r6a',tx:'Describe particle arrangement in solids, liquids and gases'},
+    {id:'r6b',tx:'Compare particle motion in different states and link to properties (compressibility, shape)'},
+    {id:'r6c',tx:'Explain what happens during melting — particles gain energy to break free from lattice'},
+    {id:'r6d',tx:'Interpret heating curves — identify flat sections as changes of state, explain why temperature is constant'}
+  ]},
+  {id:'sec7',label:'Heating & Cooling',cls:'rh-indigo',skills:[
+    {id:'r7a',tx:'Explain conduction, convection and radiation including the particle/wave mechanism for each'},
+    {id:'r7b',tx:'Understand the effect of colour and surface on thermal radiation (matt black = best absorber/emitter)'},
+    {id:'r7c',tx:'Explain how convection currents form and give examples'},
+    {id:'r7d',tx:'Apply heat transfer methods to real-life situations (vacuum flask, loft insulation, solar panels)'}
+  ]}
+];
+
+/* ─── DIAGNOSTIC QUESTIONS ─── */
+var DQ=[
+  {id:'d1',tp:'Forces & Motion',q:'A car of mass 1000 kg accelerates at 2 m/s². What is the resultant force acting on it?',
+   os:['500 N','2000 N','1002 N','200 N'],c:1,
+   ex:'F = ma = 1000 × 2 = 2000 N. Always use the resultant force in F = ma.'},
+  {id:'d2',tp:'Circular motion',q:'A satellite orbits Earth at constant speed. Which statement is correct?',
+   os:['No force acts on the satellite','The satellite is in equilibrium because it moves at constant speed','Gravity acts as the centripetal force, always directed towards Earth\'s centre','The satellite\'s speed increases as it orbits'],
+   c:2,ex:'Gravity provides the centripetal force for a satellite in circular orbit, always pointing towards Earth\'s centre. The satellite moves at constant speed but direction constantly changes — it is not in equilibrium (it is accelerating).'},
+  {id:'d3',tp:'Speed',q:'A car travels 360 m in 12 seconds. What is its average speed?',
+   os:['4320 m/s','43.2 m/s','30 m/s','0.033 m/s'],c:2,
+   ex:'v = d ÷ t = 360 ÷ 12 = 30 m/s. Units: distance in m, time in s, speed in m/s.'},
+  {id:'d4',tp:'Energy changes',q:'A ball is dropped from a height. Which energy transfer correctly describes what happens as it falls (ignoring air resistance)?',
+   os:['Kinetic energy → gravitational PE','Thermal energy → kinetic energy','Gravitational PE → kinetic energy','Chemical energy → gravitational PE'],
+   c:2,ex:'As the ball falls, gravitational potential energy (Ep = mgh) converts to kinetic energy (Ek = ½mv²). Total energy is conserved.'},
+  {id:'d5',tp:'Energy stores',q:'Which of the following is an example of energy being transferred from a chemical store?',
+   os:['A ball rolling down a hill','A stretched spring released','A battery powering a motor','A hot object cooling down'],
+   c:2,ex:'A battery stores chemical energy which is transferred to electrical energy (and then to other forms) when it powers a device.'},
+  {id:'d6',tp:'Conservation of energy',q:'A pendulum swings back and forth. At the lowest point of its swing, which energy store is greatest?',
+   os:['Gravitational PE','Thermal','Kinetic','Elastic'],
+   c:2,ex:'At the lowest point, the pendulum is at minimum height so gravitational PE is minimum. Speed is maximum here, so kinetic energy is greatest. Energy continuously transfers between gravitational PE and kinetic energy.'},
+  {id:'d7',tp:'Power',q:'A motor transfers 6000 J of energy in 30 seconds. What is its power output?',
+   os:['180 000 W','200 W','0.005 W','6030 W'],c:1,
+   ex:'P = E ÷ t = 6000 ÷ 30 = 200 W.'},
+  {id:'d8',tp:'Anomalous results',q:'A student records these times for the same event: 4.2 s, 4.1 s, 7.8 s, 4.3 s. Which value is anomalous and what should the mean be calculated from?',
+   os:['4.1 s is anomalous; use the other three','7.8 s is anomalous; calculate the mean of 4.2, 4.1 and 4.3','4.3 s is anomalous; use the other three','Include all four values in the mean'],
+   c:1,ex:'7.8 s is clearly anomalous — it does not fit the pattern of the other values (around 4.2 s). It should be excluded. Mean = (4.2 + 4.1 + 4.3) ÷ 3 = 4.2 s.'},
+  {id:'d9',tp:'Pressure',q:'A force of 80 N acts over an area of 0.4 m². What is the pressure?',
+   os:['32 Pa','200 Pa','0.005 Pa','80.4 Pa'],c:1,
+   ex:'P = F ÷ A = 80 ÷ 0.4 = 200 Pa.'},
+  {id:'d10',tp:'Pressure — real life',q:'Why does a sharp knife cut more easily than a blunt one, even when the same force is applied?',
+   os:['A sharp knife is heavier','A sharp knife has a smaller cutting area, creating a higher pressure','A sharp knife moves faster','A blunt knife has more friction'],
+   c:1,ex:'P = F ÷ A. A sharp knife has a much smaller contact area. With the same force, the pressure is much greater, allowing it to cut through material more easily.'},
+  {id:'d11',tp:'SHC',q:'Which of the following correctly defines specific heat capacity?',
+   os:['The total energy stored in a material','The energy needed to melt 1 kg of a substance','The energy needed to raise the temperature of 1 kg of a substance by 1 °C','The rate of energy transfer through a material'],
+   c:2,ex:'Specific heat capacity (c) is the energy required to raise 1 kg of a substance by 1 °C (or 1 K). Its unit is J/kg°C.'},
+  {id:'d12',tp:'SHC experiment',q:'In an SHC experiment, the calculated value of c is higher than the accepted value. What is the most likely reason?',
+   os:['The heater was too cold','Some energy was lost to the surroundings and did not heat the material','The mass of the material was overestimated','The temperature rise was measured too early'],
+   c:1,ex:'Energy is always lost to the surroundings (heating the container, air, thermometer). This means the energy Q appears larger than what actually heated the material, making the calculated c too high.'},
+  {id:'d13',tp:'States of matter',q:'Why does temperature remain constant during melting even though energy is being supplied?',
+   os:['Particles stop moving during melting','All the energy is used to break the bonds holding particles in the solid lattice, not to increase kinetic energy','The heater switches off automatically during melting','Melting releases energy which cancels the heating'],
+   c:1,ex:'During melting, energy is used to overcome the intermolecular forces holding particles in fixed positions (break bonds), not to increase particle speed. Since temperature is related to average KE of particles, temperature stays constant.'},
+  {id:'d14',tp:'Heating curves',q:'On a heating curve for water, what does a flat section at 100 °C represent?',
+   os:['The heater has been switched off','Water is heating very slowly','Water is boiling — changing from liquid to gas at constant temperature','The thermometer is broken'],
+   c:2,ex:'A flat section at 100 °C means the temperature is not changing even though energy is being supplied. This is because energy is being used to overcome intermolecular forces and convert liquid water to steam (boiling), not to increase temperature.'},
+  {id:'d15',tp:'Conduction',q:'Why do metals conduct thermal energy much better than non-metals?',
+   os:['Metals have heavier atoms that vibrate more','Metals contain free electrons that can move and transfer energy rapidly through the material','Metal atoms are closer together so vibrations spread faster','Metals have a lower specific heat capacity'],
+   c:1,ex:'Metals have free (delocalised) electrons that can move freely through the structure. These electrons transfer kinetic energy from hot to cool regions much faster than vibration alone, making metals much better thermal conductors.'},
+  {id:'d16',tp:'Convection',q:'Why does hot air rise in a convection current?',
+   os:['Hot air is heavier and sinks to the bottom','Hot air molecules move faster so they float upward','Hot air expands, becomes less dense than surrounding cooler air, and rises','Heat always travels upward'],
+   c:2,ex:'When air is heated it expands. Its density decreases (same mass, larger volume). Being less dense than the surrounding cooler air, it experiences an upward buoyancy force and rises. Cooler, denser air flows in to replace it.'},
+  {id:'d17',tp:'Radiation',q:'A matt black surface and a shiny white surface are both placed near a heat source. Which absorbs more thermal radiation?',
+   os:['Shiny white — it reflects radiation back which heats it more','Matt black — it is a better absorber of thermal radiation','They absorb the same amount','Neither — only conduction and convection transfer heat'],
+   c:1,ex:'Matt black surfaces are the best absorbers of thermal radiation. Shiny white surfaces reflect most radiation and are poor absorbers. This is why solar panels are coated black and emergency blankets are silver/shiny.'}
+];
+
+/* ─── CALCULATIONS ─── */
+var CQ=[
+  {id:'c1',tp:'Speed',q:'A runner completes a 400 m race in 50 seconds. Calculate their average speed in m/s.',
+   ans:8,tol:0.1,unit:'m/s',wk:'v = d ÷ t = 400 ÷ 50 = 8 m/s'},
+  {id:'c2',tp:'F = ma',q:'A 75 kg cyclist accelerates at 0.4 m/s². Calculate the resultant force in N.',
+   ans:30,tol:0.1,unit:'N',wk:'F = ma = 75 × 0.4 = 30 N'},
+  {id:'c3',tp:'Weight',q:'Calculate the weight of a 55 kg person on Earth (g = 10 N/kg). Give your answer in N.',
+   ans:550,tol:0,unit:'N',wk:'W = mg = 55 × 10 = 550 N'},
+  {id:'c4',tp:'Power',q:'A kettle transfers 180 000 J of energy in 3 minutes. Calculate its power in watts.',
+   ans:1000,tol:1,unit:'W',wk:'P = E ÷ t = 180000 ÷ (3×60) = 180000 ÷ 180 = 1000 W'},
+  {id:'c5',tp:'Pressure',q:'A force of 500 N acts on an area of 0.25 m². Calculate the pressure in Pa.',
+   ans:2000,tol:1,unit:'Pa',wk:'P = F ÷ A = 500 ÷ 0.25 = 2000 Pa'},
+  {id:'c6',tp:'Pressure — find area',q:'A pressure of 400 Pa is created by a force of 80 N. Calculate the area in m².',
+   ans:0.2,tol:0.005,unit:'m²',wk:'A = F ÷ P = 80 ÷ 400 = 0.2 m²'},
+  {id:'c7',tp:'SHC — Q = mcΔT',q:'Calculate the energy needed to heat 2 kg of water (c = 4200 J/kg°C) from 20 °C to 80 °C. Give your answer in joules.',
+   ans:504000,tol:100,unit:'J',wk:'Q = mcΔT = 2 × 4200 × (80−20) = 2 × 4200 × 60 = 504 000 J'},
+  {id:'c8',tp:'SHC — find c',q:'3600 J of energy raises the temperature of 2 kg of a metal by 4 °C. Calculate the specific heat capacity in J/kg°C.',
+   ans:450,tol:1,unit:'J/kg°C',wk:'c = Q ÷ (mΔT) = 3600 ÷ (2 × 4) = 3600 ÷ 8 = 450 J/kg°C'},
+  {id:'c9',tp:'SHC — find ΔT',q:'9450 J of energy is given to 0.5 kg of aluminium (c = 900 J/kg°C). Calculate the temperature rise in °C.',
+   ans:21,tol:0.2,unit:'°C',wk:'ΔT = Q ÷ (mc) = 9450 ÷ (0.5 × 900) = 9450 ÷ 450 = 21 °C'},
+  {id:'c10',tp:'Electrical energy',q:'An immersion heater runs at 230 V and 5 A for 4 minutes. Calculate the energy transferred in joules.',
+   ans:276000,tol:100,unit:'J',wk:'Q = VIt = 230 × 5 × (4 × 60) = 230 × 5 × 240 = 276 000 J'}
+];
+
+var ragScores={}, ds={}, cs={};
+
+function sp(id){
+  document.querySelectorAll('.pg').forEach(function(p){p.classList.remove('on')});
+  document.querySelectorAll('.nb').forEach(function(b){b.classList.remove('on')});
+  document.getElementById('pg-'+id).classList.add('on');
+  var m={ko:0,sa:1,dq:2,cq:3,sm:4};
+  document.querySelectorAll('.nb')[m[id]].classList.add('on');
+  window.scrollTo(0,0);
+}
+
+function bSA(){
+  var c=document.getElementById('sa-wrap');c.innerHTML='';
+  RAG_SECTIONS.forEach(function(sec){
+    var wrap=document.createElement('div');wrap.className='rag-section';
+    var head=document.createElement('div');
+    head.className='rag-header '+sec.cls;
+    head.textContent=sec.label;
+    var body=document.createElement('div');body.className='rag-body';
+    sec.skills.forEach(function(sk){
+      var row=document.createElement('div');row.className='rag-row';
+      row.innerHTML='<span class="rag-skill">'+sk.tx+'</span>'
+        +'<div class="rag-btns">'
+        +'<button class="rb2" onclick="setRAG(\''+sk.id+'\',\'g\',this)" title="Confident">G</button>'
+        +'<button class="rb2" onclick="setRAG(\''+sk.id+'\',\'a\',this)" title="Unsure">A</button>'
+        +'<button class="rb2" onclick="setRAG(\''+sk.id+'\',\'r\',this)" title="Not yet">R</button>'
+        +'</div>';
+      body.appendChild(row);
+    });
+    wrap.appendChild(head);wrap.appendChild(body);
+    c.appendChild(wrap);
+  });
+}
+
+function setRAG(id,v,btn){
+  ragScores[id]=v;
+  btn.parentElement.querySelectorAll('button').forEach(function(b){
+    b.classList.remove('rg','ra','rr');
+  });
+  btn.classList.add(v==='g'?'rg':v==='a'?'ra':'rr');
+}
+
+function bDQ(){
+  var c=document.getElementById('dq-wrap');c.innerHTML='';
+  DQ.forEach(function(q,i){
+    var d=document.createElement('div');d.className='qb';
+    var h='<p style="font-size:12px;font-weight:600;color:#888;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">'+q.tp+' · Q'+(i+1)+' of '+DQ.length+'</p>'
+      +'<p class="qt">'+q.q+'</p>';
+    q.os.forEach(function(o,j){
+      h+='<button class="ob" onclick="chkD(\''+q.id+'\','+j+','+q.c+',this,\'fb-'+q.id+'\')">'+String.fromCharCode(65+j)+') '+o+'</button>';
+    });
+    h+='<div class="fb" id="fb-'+q.id+'"></div>';
+    d.innerHTML=h;c.appendChild(d);
+  });
+}
+
+function chkD(qid,ch,co,btn,fbid){
+  btn.parentElement.querySelectorAll('.ob').forEach(function(b){b.disabled=true});
+  var fb=document.getElementById(fbid);fb.classList.add('on');
+  var q=DQ.filter(function(x){return x.id===qid})[0];
+  if(ch===co){
+    btn.classList.add('oc');fb.className='fb on fbc';
+    fb.innerHTML='<strong>Correct!</strong> '+q.ex;ds[qid]=true;
+  } else {
+    btn.classList.add('ow');
+    btn.parentElement.querySelectorAll('.ob')[co].classList.add('orc');
+    fb.className='fb on fbw';
+    fb.innerHTML='<strong>Incorrect.</strong> '+q.ex;ds[qid]=false;
+  }
+}
+
+function bCQ(){
+  var c=document.getElementById('cq-wrap');c.innerHTML='';
+  CQ.forEach(function(q,i){
+    var d=document.createElement('div');d.className='card';d.style.marginBottom='14px';
+    d.innerHTML='<p style="font-size:12px;font-weight:600;color:#888;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">'+q.tp+' · Q'+(i+1)+' of '+CQ.length+'</p>'
+      +'<p style="font-size:14px;margin-bottom:10px;line-height:1.55">'+q.q+'</p>'
+      +'<p style="font-size:12px;color:#888;margin-bottom:2px">Answer in '+q.unit+'</p>'
+      +'<input class="ci" type="number" id="ci-'+q.id+'" placeholder="Type your numerical answer..." step="any"/>'
+      +'<button class="ckb" onclick="chkC(\''+q.id+'\','+q.ans+','+q.tol+',\'cf-'+q.id+'\')">Check answer</button>'
+      +'<div class="fb" id="cf-'+q.id+'"></div>';
+    c.appendChild(d);
+  });
+}
+
+function chkC(id,ans,tol,fbid){
+  var inp=document.getElementById('ci-'+id);
+  var v=parseFloat(inp.value);
+  var fb=document.getElementById(fbid);fb.classList.add('on');
+  if(isNaN(v)){fb.className='fb on fbw';fb.textContent='Please enter a numerical answer.';return;}
+  inp.disabled=true;
+  var q=CQ.filter(function(x){return x.id===id})[0];
+  if(Math.abs(v-ans)<=tol){
+    fb.className='fb on fbc';
+    fb.innerHTML='<strong>Correct!</strong> Working: '+q.wk;cs[id]=true;
+  } else {
+    fb.className='fb on fbw';
+    fb.innerHTML='<strong>Not quite.</strong> Correct answer: <strong>'+ans+' '+q.unit+'</strong>. Working: '+q.wk;cs[id]=false;
+  }
+}
+
+function bs(){
+  var dT=DQ.length,dR=Object.values(ds).filter(function(v){return v}).length;
+  var cT=CQ.length,cR=Object.values(cs).filter(function(v){return v}).length;
+  var tot=dT+cT,right=dR+cR;
+  var pct=tot>0?Math.round(right/tot*100):0;
+  var col=pct>=70?'#166534':pct>=50?'#92400e':'#991b1b';
+  var bg=pct>=70?'#dcfce7':pct>=50?'#fef3c7':'#fee2e2';
+  var lbl=pct>=70?'Great work!':pct>=50?'Good progress — keep revising.':'Needs more revision.';
+
+  /* count RAG per section */
+  var secMap={
+    sec1:{label:'Forces & Motion',skills:['r1a','r1b','r1c','r1d'],di:['d1','d2','d3','d4'],ci:['c1','c2','c3']},
+    sec2:{label:'Energy Stores & Transfers',skills:['r2a','r2b','r2c','r2d'],di:['d5','d6'],ci:[]},
+    sec3:{label:'Power',skills:['r3a','r3b','r3c','r3d'],di:['d7','d8'],ci:['c4']},
+    sec4:{label:'Pressure',skills:['r4a','r4b','r4c','r4d'],di:['d9','d10'],ci:['c5','c6']},
+    sec5:{label:'Thermal Physics & SHC',skills:['r5a','r5b','r5c','r5d'],di:['d11','d12'],ci:['c7','c8','c9','c10']},
+    sec6:{label:'States of Matter',skills:['r6a','r6b','r6c','r6d'],di:['d13','d14'],ci:[]},
+    sec7:{label:'Heating & Cooling',skills:['r7a','r7b','r7c','r7d'],di:['d15','d16','d17'],ci:[]}
+  };
+
+  var rows='';var strong=[];var weak=[];var developing=[];
+
+  Object.keys(secMap).forEach(function(k){
+    var sec=secMap[k];
+    var seen={};var qr=[];
+    sec.di.forEach(function(id){if(!seen[id]&&ds[id]!==undefined){seen[id]=1;qr.push(ds[id])}});
+    sec.ci.forEach(function(id){if(!seen[id]&&cs[id]!==undefined){seen[id]=1;qr.push(cs[id])}});
+    var ragVals=sec.skills.map(function(id){return ragScores[id]}).filter(Boolean);
+    var ragG=ragVals.filter(function(v){return v==='g'}).length;
+    var ragA=ragVals.filter(function(v){return v==='a'}).length;
+    var ragR=ragVals.filter(function(v){return v==='r'}).length;
+    var qp=qr.length?qr.filter(function(v){return v}).length/qr.length:null;
+    var st,pc;
+    if(qp!==null){
+      if(qp>=0.75){st='Strong';pc='pig';}
+      else if(qp>=0.5){st='Developing';pc='pia';}
+      else{st='Needs work';pc='pir';}
+    } else if(ragG===sec.skills.length){st='Self-confident';pc='pig';}
+    else if(ragR>0){st='Needs work';pc='pir';}
+    else if(ragA>0){st='Developing';pc='pia';}
+    else{st='Not yet assessed';pc='pia';}
+
+    var ragStr='';
+    if(ragVals.length){
+      ragStr=' <span style="font-size:12px;color:#888">(RAG: '+ragG+'G / '+ragA+'A / '+ragR+'R)</span>';
+    }
+    rows+='<div class="tr2"><span style="font-size:14px">'+sec.label+ragStr+'</span><span class="pill '+pc+'">'+st+'</span></div>';
+    if(st==='Strong'||st==='Self-confident')strong.push(sec.label);
+    else if(st==='Developing')developing.push(sec.label);
+    if(st==='Needs work')weak.push(sec.label);
+  });
+
+  /* total RAG counts */
+  var allRAG=Object.values(ragScores);
+  var totG=allRAG.filter(function(v){return v==='g'}).length;
+  var totA=allRAG.filter(function(v){return v==='a'}).length;
+  var totR=allRAG.filter(function(v){return v==='r'}).length;
+  var totSkills=28;
+
+  var html='<div class="g3" style="margin-bottom:16px">'
+    +'<div class="stat-card"><div class="stat-label">Questions correct</div><div class="stat-val">'+right+'/'+tot+'</div></div>'
+    +'<div class="stat-card"><div class="stat-label">Score</div><div class="stat-val" style="color:'+col+'">'+pct+'%</div></div>'
+    +'<div class="stat-card" style="background:'+bg+'"><div class="stat-label">Result</div><div style="font-size:13px;font-weight:700;color:'+col+';margin-top:6px;line-height:1.4">'+lbl+'</div></div>'
+    +'</div>'
+    +'<div class="g3" style="margin-bottom:16px">'
+    +'<div class="stat-card"><div class="stat-label">Diagnostic MCQ</div><div class="stat-val">'+dR+'/'+dT+'</div></div>'
+    +'<div class="stat-card"><div class="stat-label">Calculations</div><div class="stat-val">'+cR+'/'+cT+'</div></div>'
+    +'<div class="stat-card"><div class="stat-label">RAG Skills rated</div><div class="stat-val">'+allRAG.length+'/'+totSkills+'</div></div>'
+    +'</div>';
+
+  if(allRAG.length>0){
+    html+='<div class="st">RAG self-assessment overview</div>'
+      +'<div class="card" style="margin-bottom:14px">'
+      +'<div class="g3">'
+      +'<div style="text-align:center"><div style="font-size:22px;font-weight:700;color:#166534">'+totG+'</div><div style="font-size:12px;color:#888">Green — confident</div></div>'
+      +'<div style="text-align:center"><div style="font-size:22px;font-weight:700;color:#d97706">'+totA+'</div><div style="font-size:12px;color:#888">Amber — unsure</div></div>'
+      +'<div style="text-align:center"><div style="font-size:22px;font-weight:700;color:#dc2626">'+totR+'</div><div style="font-size:12px;color:#888">Red — not yet</div></div>'
+      +'</div></div>';
+  }
+
+  html+='<div class="st">Topic-by-topic breakdown</div>'
+    +'<div class="card">'+rows+'</div>';
+
+  if(strong.length){
+    html+='<div class="card c-green" style="margin-top:12px">'
+      +'<h3 style="color:#166534;margin-bottom:6px">Topics you know well</h3>'
+      +'<p style="font-size:13px;color:#444">'+strong.join(' &nbsp;·&nbsp; ')+'</p></div>';
+  }
+  if(developing.length){
+    html+='<div class="card c-amber" style="margin-top:12px">'
+      +'<h3 style="color:#92400e;margin-bottom:6px">Topics to consolidate</h3>'
+      +'<p style="font-size:13px;color:#444">'+developing.join(' &nbsp;·&nbsp; ')+'</p></div>';
+  }
+  if(weak.length){
+    html+='<div class="card c-red" style="margin-top:12px">'
+      +'<h3 style="color:#991b1b;margin-bottom:6px">Priority areas to revise</h3>'
+      +'<p style="font-size:13px;color:#444">'+weak.join(' &nbsp;·&nbsp; ')+'</p>'
+      +'<p style="font-size:13px;color:#666;margin-top:8px">Return to the Knowledge Organiser, re-read those sections carefully, then retry the questions.</p></div>';
+  }
+  if(!strong.length&&!weak.length&&!developing.length&&tot===0&&allRAG.length===0){
+    html+='<div class="card c-amber" style="margin-top:12px"><p style="font-size:13px;color:#444">Complete the RAG self-assessment and questions first to see your personalised breakdown.</p></div>';
+  }
+  html+='<div style="text-align:center;margin-top:24px"><button class="ab" onclick="sp(\'ko\')">Review Knowledge Organiser →</button></div>';
+  document.getElementById('sm-wrap').innerHTML=html;
+}
+
+bSA();bDQ();bCQ();
+</script>
+</body>
+</html>
